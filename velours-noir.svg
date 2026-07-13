@@ -1,0 +1,21 @@
+<svg viewBox="0 0 160 220" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Illustration of the Velours Noir perfume bottle">
+  <defs>
+    <linearGradient id="vn-glass" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#f8f1e7"/>
+      <stop offset="1" stop-color="#e9d6cd"/>
+    </linearGradient>
+    <linearGradient id="vn-liquid" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#b8687c"/>
+      <stop offset="1" stop-color="#6e3346"/>
+    </linearGradient>
+  </defs>
+  <rect x="0" y="0" width="160" height="220" rx="14" fill="#f1e4d6"/>
+  <rect x="66" y="20" width="28" height="22" rx="5" fill="#8a3f52"/>
+  <rect x="73" y="12" width="14" height="10" rx="2" fill="#b8687c"/>
+  <rect x="75" y="42" width="10" height="14" fill="url(#vn-glass)" stroke="#3a2a30" stroke-width="1"/>
+  <path d="M52 56c0-3 2.5-5.5 5.5-5.5h45c3 0 5.5 2.5 5.5 5.5v122c0 12-9.5 22-21.5 22H73.5c-12 0-21.5-10-21.5-22V56Z"
+        fill="url(#vn-glass)" stroke="#3a2a30" stroke-width="1.2"/>
+  <path d="M55 130h50v46c0 10-8 18-19 18H74c-11 0-19-8-19-18v-46Z" fill="url(#vn-liquid)" opacity="0.6"/>
+  <text x="80" y="102" text-anchor="middle" font-family="Georgia, serif" font-size="8" fill="#3a2a30">N°1</text>
+  <text x="80" y="114" text-anchor="middle" font-family="Georgia, serif" font-size="7" fill="#6b5560">VELOURS</text>
+</svg>
